@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:25:13+00:00",
+ "generated_at": "2026-12-05T00:25:37+00:00",
  "source": "https://statsapi.mlb.com/api/v1/eventTypes",
  "date": "2026-12-04",
  "note": "Pending official-scorer rulings observed in live feeds. A case keeps when it was first and last seen and what the same play later resolved to. Nothing is inferred.",
